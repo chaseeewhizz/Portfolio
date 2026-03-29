@@ -1,0 +1,173 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>AguaDev | Portfolio</title>
+</head>
+
+<body>
+    <nav>
+        <div class="pr1">
+            <img src="goat.jpg" alt="profile">
+            <h2 class="website">AguaDev</h2>
+        </div>
+
+        <button class="hamburger" onclick="document.querySelector('.pr2').classList.toggle('open')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="pr2">
+            <p onclick="document.getElementById('home').scrollIntoView({behavior: 'smooth'})">Home</p>
+            <p onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">About</p>
+            <p onclick="document.getElementById('tech').scrollIntoView({behavior: 'smooth'})">Tech</p>
+            <p onclick="document.getElementById('certificates').scrollIntoView({behavior: 'smooth'})">Certifications</p>
+            <p onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contacts</p>
+        </div>
+    </nav>
+    <section class="home" id="home">
+        <div class="home-content">
+            <div class="home-text">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Charles Aguada</h1>
+                <h3 class="role">Aspiring Web Developer</h3>
+                <p class="bio">“The phoenix must burn to emerge.”</p>
+                <p class="bio-s">- Janet Fitch</p>
+            </div>
+            <div class="home-image">
+                <div class="img-wrapper">
+                    <img src="ako2.jpg" alt="Charles Aguada">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>
+                        <b>Charles Angelo Sy Tamco Aguada</b>, 3rd year student from <b>STI College Malolos</b> under
+                        the program of <b>Bachelor of Science in Information Technology</b>.
+                        Being a student teach me how to be responsible, learn to manage my time, self-respect,
+                        and stand up for your own good. Failure doesn't mean you can't achieve anything, you can
+                        just learn in a hard way sometimes.
+                        It is hard for me to learn, especially I'm a visual learner. When I'm not coding, I usually
+                        play or listen to music. Escaping from the madness of the environment, I tend to isolate myself.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="tech" id="tech">
+        <div class="tech-container">
+            <h2>Tech Stack</h2>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>HTML</h3>
+                    <p>Building the structure and foundation of web pages using semantic markup.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>CSS</h3>
+                    <p>Creating responsive, beautiful, and modern designs with Flexbox and Grid.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>JavaScript</h3>
+                    <p>Adding interactivity, dynamic behavior, and logic to websites and applications.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Java</h3>
+                    <p>Object-oriented programming for building scalable and robust backend systems.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Python</h3>
+                    <p>Versatile language used for scripting, data analysis, and backend development.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Flutterflow</h3>
+                    <p>Low-code platform for building beautiful cross-platform mobile and web apps visually.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="certificates" id="certificates">
+        <div class="certificates-container">
+            <h2>Certificates</h2>
+
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <h3>Java Fundamentals</h3>
+                    <p>Oracle Academy</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Bridging Knowledge: Digital Divide, Cybersecurity and Programming</h3>
+                    <p>STI College Malolos</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Cybersecurity Essentials</h3>
+                    <p>Cisco Networking Academy</p>
+                </div>
+                <div class="cert-card">
+                    <h3>SD, MM, PP, FI, CO modules of S/4HANA using Global Bike</h3>
+                    <p>SAP University Alliances</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <h2>Contacts</h2>
+            <p class="tagline">Message and connect with me.</p>
+
+            <div class="social-links">
+                <a href="https://mail.google.com/mail/?view=cm&to=chasepoji@gmail.com" class="social-btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png" alt="Gmail">
+                    Gmail
+                </a>
+                <a href="https://www.facebook.com/https.chase/" target="_blank" class="social-btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook">
+                    Facebook
+                </a>
+                <a href="https://github.com/chaseeewhizz" target="_blank" class="social-btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub">
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/charles-sy-aguada/" target="_blank" class="social-btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+                    LinkedIn
+                </a>
+            </div>
+
+            <div class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Full name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Email">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" placeholder="What's this about?">
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="Write your message here..."></textarea>
+                </div>
+
+                <button class="submit-btn">Send Message</button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
